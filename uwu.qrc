@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/teta">
+        <file>qeqq.jpg</file>
+    </qresource>
+</RCC>

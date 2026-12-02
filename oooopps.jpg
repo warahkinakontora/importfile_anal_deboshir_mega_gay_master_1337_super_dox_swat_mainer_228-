@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/opa">
+        <file>oooopps.qrc</file>
+    </qresource>
+</RCC>
